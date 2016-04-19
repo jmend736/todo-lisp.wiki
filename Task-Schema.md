@@ -91,7 +91,7 @@ must be 2 digits long.
 
 ('deadline "1958-09-09;1158")
 ```
-This creates a deadline for the task that is September 9th, at 11:58 AM. 
+This creates a deadline for the task that is September 9th 1958, at 11:58 AM. 
 ####
 
 ###`<dependencies>`
