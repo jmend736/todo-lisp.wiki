@@ -196,7 +196,7 @@ in the string.
 
 ```scheme
 
-('break-interval "45m-every-09") 
+('break-interval "45m-every-09h") 
 
 ```
 
