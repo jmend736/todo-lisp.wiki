@@ -168,7 +168,7 @@ in the string.
 ####Example 
 
 ```scheme
-('time-per-task "03h15m")
+('time-per-task "03h-15m")
 ```
 
 This says that user wants to spend 3 hours and 15 minutes at most per
