@@ -27,6 +27,8 @@ Each line represents either:
 For schedule-options and tasks, their individual fields are separated by a configurable `[DELIM]` string. 
 
 
+__Lines with only whitespace are ignored.__
+
 ##schedule-option
 
 A schedule-option corresponds to a [[schedule-option as described in the task schema|Task-Schema#schedule-options]].
