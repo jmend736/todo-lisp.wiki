@@ -36,7 +36,7 @@ A schedule-option corresponds to a [[schedule-option as described in the task sc
 ```
 
 ###Example
-`DELIM` = `#!`
+`[DELIM]` = `#!`
 
 ```
 8h, 8h, 5h, 3h, 2h, 0h, 0h #! 03h-15m #! 45m-every-09h
@@ -52,7 +52,7 @@ A task corresponds to a [[task as described in the task schema|Task-Schema#indiv
 
 ###Example
 
-`DELIM` = `#!`
+`[DELIM]` = `#!`
 
 ```
 1 #! task 1 depends on task 2  #! 1958-09-09-11-58 #! 11d-22h-63m #! 2
