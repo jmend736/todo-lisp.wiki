@@ -2,7 +2,7 @@
 
 __Delimiter__: `#!`
 
-__Task Separator: `--BEGIN--`
+__Task Separator__: `--BEGIN--`
 
 ```
 8h, 8h, 5h, 3h, 2h, 0h, 0h #! 03h-15m #! 45m-every-09h
