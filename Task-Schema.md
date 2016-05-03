@@ -70,7 +70,7 @@ String time representation that represents the fixed moment in time
 that a task must be completed by.
 
 ####Time Format 
-`"YYYY-MM-DD;HHMM"` (24 hr notation)
+`"YYYY-MM-DD-HH-MM"` (24 hr notation)
 
 `"YYYY"` - The year field of the fixed time. Must be 4 digits long.
 
@@ -80,7 +80,7 @@ and in the interval `[1, 12]`.
 -`"DD"` - The day field of the fixed time. Must be 2 digits long,
 and in the interval `[1, 31]`.
 
-- `"HHMM"` - The hour (`HH`) and minute (`MM`) portion of the fixed
+- `"HH` & `MM"` - The hour (`HH`) and minute (`MM`) portion of the fixed
 time. This is in 24 hour format. So, `HH` must be in the interval
 `[00, 23]`, and `MM` must be in the interval `[00, 59].` Both portions
 must be 2 digits long. 
