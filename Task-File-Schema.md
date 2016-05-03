@@ -22,7 +22,7 @@ Each line represents either:
 
 2. A [[task|Task-File-Schema#task]]
 
-3. A [[task-separator|Task-File-Schema]]
+3. A [[task-separator|Task-File-Schema#task-separator]]
 
 For schedule-options and tasks, their individual fields are separated by a configurable `[DELIM]` string. 
 
