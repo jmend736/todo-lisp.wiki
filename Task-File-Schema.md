@@ -24,7 +24,7 @@ Each line represents either:
 
 3. A [[task-separator|Task-File-Schema]]
 
-For schedule-options and task separators, their individual fields are separated by a configurable `[SEP]` string. 
+For schedule-options and task separators, their individual fields are separated by a configurable `[DELIM]` string. 
 
 
 ##schedule-option
@@ -32,10 +32,11 @@ For schedule-options and task separators, their individual fields are separated 
 A schedule-option corresponds to a [[schedule-option as described in the task schema|Task-Schema#schedule-options]].
 
 ```
- <hours-per-day> [SEP] <time-per-task> [SEP] <break-interval> 
+ <hours-per-day> [DELIM] <time-per-task> [DELIM] <break-interval> 
 ```
 
 ###Example
+
 ```
 8h, 8h, 5h, 3h, 2h, 0h, 0h #! 03h-15m #! 45m-every-09h
 ```
@@ -45,10 +46,12 @@ A schedule-option corresponds to a [[schedule-option as described in the task sc
 A task corresponds to a [[task as described in the task schema|Task-Schema#individual-task]]. 
 
 ```
- <id> [SEP] <description> [SEP] <deadline> [SEP] <duration> [SEP]<dependencies>
+ <id> [DELIM] <description> [DELIM] <deadline> [DELIM] <duration> [DELIM] <dependencies>
 ```
 
 ###Example
+
+`DELIM` = `#!`
 
 ```
 1 #! task 1 depends on task 2  #! 1958-09-09-11-58 #! 11d-22h-63m #! 2
