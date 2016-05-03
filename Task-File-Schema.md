@@ -58,6 +58,9 @@ A task corresponds to a [[task as described in the task schema|Task-Schema#indiv
 1 #! task 1 depends on task 2  #! 1958-09-09-11-58 #! 11d-22h-63m #! 2
 ```
 
-###task-separator
+##task-separator
 
 A task-separator denotes separates the schedule-option lines from the task lines. __Before__ the parser encounters the task-separator, it will only attempt to parse __schedule-option__ lines. The parser will switch to only parsing __task__ lines only __after__ it encounters the __task-separator__. 
+
+In the example file at the top of the page, only __schedule-options__ are parsed before `--BEGIN--` and only __tasks__ are parsed after `--BEGIN--`. 
+
