@@ -74,11 +74,9 @@ that a task must be completed by.
 
 `"YYYY"` - The year field of the fixed time. Must be 4 digits long.
 
--`"MM"` - The month field of the fixed time. Must be 2 digits long,
-and in the interval `[1, 12]`.
+-`"MM"` - The month field of the fixed time. Must be integers in the interval `[1, 12]`.
 
--`"DD"` - The day field of the fixed time. Must be 2 digits long,
-and in the interval `[1, 31]`.
+-`"DD"` - The day field of the fixed time. Must be integers in the interval `[1, 31]`.
 
 - `"HH` & `MM"` - The hour (`HH`) and minute (`MM`) portion of the fixed
 time. This is in 24 hour format. So, `HH` must be in the interval
