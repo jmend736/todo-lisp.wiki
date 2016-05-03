@@ -24,7 +24,7 @@ Each line represents either:
 
 3. A [[task-separator|Task-File-Schema]]
 
-For schedule-options and task separators, their individual fields are separated by a configurable `[DELIM]` string. 
+For schedule-options and tasks, their individual fields are separated by a configurable `[DELIM]` string. 
 
 
 ##schedule-option
