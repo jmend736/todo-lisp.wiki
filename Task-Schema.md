@@ -6,7 +6,6 @@
 ('task 
 	('id <id>) 
 	('description <description>) 
-	('duration <duration>) 
 	('deadline <deadline>) 
 	('duration <duration>)
 	('dependencies <dependencies>))
