@@ -62,5 +62,17 @@ A task corresponds to a [[task as described in the task schema|Task-Schema#indiv
 
 A task-separator denotes separates the schedule-option lines from the task lines. __Before__ the parser encounters the task-separator, it will only attempt to parse __schedule-option__ lines. The parser will switch to only parsing __task__ lines only __after__ it encounters the __task-separator__. 
 
-In [[the example file|Task-File-Schema#example-task-file]] at the top of the page, only __schedule-options__ are parsed before `--BEGIN--` and only __tasks__ are parsed after `--BEGIN--`. 
+In [[the example file|Task-File-Schema#example-task-file]] at the top of the page, only __schedule-options__ are parsed before `--BEGIN--` and only __tasks__ are parsed __after__ `--BEGIN--`. 
 
+
+#Reader:Read-Tasks
+
+Use `reader:read-tasks` in `file-reader.scm` in order to parse a task file. 
+
+##Example
+
+We'll use [[the example file|Task-File-Schema#example-task-file]], and call it `test.txt`
+
+```scheme
+(reader:read-tasks "test.txt" "#!" "--BEGIN--")
+```
