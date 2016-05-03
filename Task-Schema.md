@@ -78,7 +78,7 @@ that a task must be completed by.
 -`"DD"` - The day field of the fixed time. Must be 2 digit integers in the interval `[1, 31]`.
 
 
--`"HH"` - The hour portion of the fixed time. This is in 24 hour format. `"HH"` must be 2 digits long, and in the interval `[00, 59]`.
+-`"HH"` - The hour portion of the fixed time. This is in 24 hour format. `"HH"` must be 2 digits long, and in the interval `[1, 12]`.
 
 -`"mm"` - The minute portion of the fixed time. `"mm"` must be 2 digits long, and `"mm"` must be in the interval `[00, 59]`.
 
