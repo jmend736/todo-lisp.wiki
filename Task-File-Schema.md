@@ -25,4 +25,6 @@ Each line represents either:
 3. A `task-separator`
 
 
-##[[`schedule-option`|Task-Schema#schedule-options]]
+##[[schedule-option|Task-Schema#schedule-options]]
+
+A schedule-option corresponds to a [[schedule-option as described in the task schema|Task-Schema#schedule-options]]. 
