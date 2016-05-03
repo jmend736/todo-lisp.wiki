@@ -24,7 +24,7 @@ Each line represents either:
 
 3. A `task-separator`
 
-For task an task separator, their individual fields are separated by a configurable `field-separator`
+For schedule-options and task separators, their individual fields are separated by a configurable `[SEP]` string. 
 
 
 ##schedule-option
@@ -32,5 +32,5 @@ For task an task separator, their individual fields are separated by a configura
 A schedule-option corresponds to a [[schedule-option as described in the task schema|Task-Schema#schedule-options]].
 
 ```
- <hours-per-day> <time-per-task> break-interval <break-interval> 
+ <hours-per-day> [SEP] <time-per-task> [SEP] <break-interval> 
 ```
