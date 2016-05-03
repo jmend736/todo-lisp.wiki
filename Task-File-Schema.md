@@ -20,7 +20,7 @@ Each line represents either:
 
 1. A [[schedule-option|Task-File-Schema#schedule-option]]
 
-2. A `task`
+2. A [[task|Task-File-Schema#task]]
 
 3. A `task-separator`
 
