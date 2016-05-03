@@ -13,3 +13,13 @@ __Task Separator__: `--BEGIN--`
 2 #! task 2 depends on nothing #! 1958-09-09-01-40 #! 00d-00h-30m #!
 
 ```
+
+#Schema
+
+Each line represents either: 
+
+1. A `schedule-option`
+
+2. A `task`
+
+3. A `task-separator`
