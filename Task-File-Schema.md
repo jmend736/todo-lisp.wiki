@@ -34,3 +34,7 @@ A schedule-option corresponds to a [[schedule-option as described in the task sc
 ```
  <hours-per-day> [SEP] <time-per-task> [SEP] <break-interval> 
 ```
+
+##task
+
+A task corresponds to a [[task as described in the task schema|Task-Schema#individual-task]]
