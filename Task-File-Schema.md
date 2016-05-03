@@ -22,7 +22,7 @@ Each line represents either:
 
 2. A [[task|Task-File-Schema#task]]
 
-3. A `task-separator`
+3. A [[`task-separator`|Task-File-Schema]]
 
 For schedule-options and task separators, their individual fields are separated by a configurable `[SEP]` string. 
 
@@ -53,3 +53,7 @@ A task corresponds to a [[task as described in the task schema|Task-Schema#indiv
 ```
 1 #! task 1 depends on task 2  #! 1958-09-09-11-58 #! 11d-22h-63m #! 2
 ```
+
+###task-separator
+
+A task-separator 
