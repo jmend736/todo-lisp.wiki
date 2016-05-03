@@ -67,7 +67,7 @@ In [[the example file|Task-File-Schema#example-task-file]] at the top of the pag
 
 #Reader:Read-Tasks
 
-Use `reader:read-tasks` in `file-reader.scm` in order to parse a task file. 
+Use `reader:read-tasks` in `file-reader.scm` in order to parse a task file. It's first argument is the file name of the task file, the second argument is the field delimiter, and the third argument is the task separator. 
 
 ##Example
 
@@ -79,3 +79,60 @@ We'll use [[the example file|Task-File-Schema#example-task-file]], and call it `
 ;Value 37: ((options "8h, 8h, 5h, 3h, 2h, 0h, 0h" "03h-15m" "45m-every-09h") (task "1" "task 1 depends on task 2" "1958-09-09-11-58" "11d-22h-63m" "2") (task "2" "task 2 depends on nothing" "1958-09-09-01-40" "00d-00h-30m" ""))
 ```
 
+##Success Case 
+
+If the file is well formed, the function will return a list of the validated schedule option and task lines, as seen above. Evaluate the `car` of each nested list to see if it's an `option` or a `task`. 
+
+##Failure Case 
+
+If one of the lines in the file isn't well formed, the function will return an error object. An error object is a list of:
+
+```scheme
+('reader-error <line-number> <error-type> <line-content>
+```
+
+`<line-number>` - the line number of the malformed line
+
+`<error-type>` - lets you know which field in the line was malformed, or `'error:length` if the wrong number of fields are present. 
+
+List of errors: 
+
+```scheme
+;;task errors 
+(define parser:error:length 'error:length)
+(define parser:error:id 'error:id)
+(define parser:error:duration 'error:duration)
+(define parser:error:deadline 'error:deadline)
+(define parser:error:description 'error:description)
+(define parser:error:dependencies 'error:dependencies)
+
+;;schedule-option errors 
+(define parser:error:hours-per-day 'error:hours-per-day)
+(define parser:error:time-per-task 'error:time-per-task)
+(define parser:error:break-interval 'error:break-interval)
+```
+
+`<line-content>` - the malformed lined itself 
+
+###Example
+
+Note the lack of a `-` in the second field of the first line. 
+
+New `test.txt`: 
+
+```
+
+8h, 8h, 5h, 3h, 2h, 0h, 0h #! 03h15m #! 45m-every-09h
+
+--BEGIN--
+
+1 #! task 1 depends on task 2  #! 1958-09-09-11-58 #! 11d-22h-63m #! 2
+2 #! task 2 depends on nothing #! 1958-09-09-01-40 #! 00d-00h-30m #!
+
+```
+
+```scheme
+(reader:read-tasks "test.txt" "#!" "--BEGIN--")
+;Value 38: (reader-error 1 error:time-per-task "8h, 8h, 5h, 3h, 2h, 0h, 0h #! 03h15m #! 45m-every-09h")
+```
+This lets the user know that the `time-per-task` field of line `1` of `test.txt` is malformed.  
