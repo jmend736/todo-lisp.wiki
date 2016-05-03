@@ -116,7 +116,7 @@ List of errors:
 
 ###Example
 
-Note the lack of a `-` in the second field of the first line. 
+Note the lack of a `-` in the second field of the `1`th line. 
 
 New `test.txt`: 
 
