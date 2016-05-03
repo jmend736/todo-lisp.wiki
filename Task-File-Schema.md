@@ -25,4 +25,4 @@ Each line represents either:
 3. A `task-separator`
 
 
-##[schedule-option|]`
+##[schedule-option|Task-Schema#schedule-options]`
