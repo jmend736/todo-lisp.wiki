@@ -114,7 +114,7 @@ started.
 ##Schedule Options:
 
 ```scheme
-('schedule-options
+('options
 	('hours-per-day <hours-per-day>)
 	('time-per-task <time-per-task>)
 	('break-interval <break-interval>))
