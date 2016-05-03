@@ -60,4 +60,4 @@ A task corresponds to a [[task as described in the task schema|Task-Schema#indiv
 
 ###task-separator
 
-A task-separator 
+A task-separator denotes separates the schedule-option lines from the task lines. __Before__ the parser encounters the task-separator, it will only attempt to parse __schedule-option__ lines. The parser will switch to only parsing __task__ lines only __after__ it encounters the __task-separator__. 
