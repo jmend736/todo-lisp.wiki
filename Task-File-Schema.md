@@ -1,6 +1,6 @@
 #Example Task File
 
-__Delimiter__: `#!`
+__Field Delimiter__: `#!`
 
 __Task Separator__: `--BEGIN--`
 
