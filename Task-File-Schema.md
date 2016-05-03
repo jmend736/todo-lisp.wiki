@@ -47,3 +47,9 @@ A task corresponds to a [[task as described in the task schema|Task-Schema#indiv
 ```
  <id> [SEP] <description> [SEP] <deadline> [SEP] <duration> [SEP]<dependencies>
 ```
+
+###Example
+
+```
+1 #! task 1 depends on task 2  #! 1958-09-09-11-58 #! 11d-22h-63m #! 2
+```
