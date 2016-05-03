@@ -86,7 +86,7 @@ that a task must be completed by.
 
 ```scheme
 
-('deadline "1958-09-09;1158")
+('deadline "1958-09-09-11-58")
 ```
 This creates a deadline for the task that is September 9th 1958, at 11:58 AM. 
 ####
