@@ -18,7 +18,7 @@ __Task Separator__: `--BEGIN--`
 
 Each line represents either: 
 
-1. A `schedule-option`
+1. A [[schedule-option|Task-File-Schema#schedule-option]]
 
 2. A `task`
 
